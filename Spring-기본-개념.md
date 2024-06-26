@@ -1,30 +1,29 @@
 # GDSC - Spring 기초반
 
-JAVA 기초
+[Spring 게시판 구현과정](https://peat-question-790.notion.site/Spring-226d537c999f4813aa09f777cd8c0e51)
+
+---
+
+## JAVA 기초
 - 절차적 프로그래밍 & 객체지향 프로그래밍
 - 접근 제어자 (public, private, static)
 - 인터페이스
 - getter와 setter
 - 컬렉션
 
-Spring 
+## Spring 
 - spring Framework
 - spring 장점/특징
+-스프링의 핵심원리 - 객체지향의 원리 와 스프링이 어떻게 지원하는 지
+-IOC(제어의 역전), DI(의존 관계), 컨테이너,  다형성
+-SOLID(객체지향 설계의 원칙)- SRP, OCP, DIP,
 
+# JAVA 기초
 ---
-## JAVA 기초 개념
-스프링의 핵심원리 - 객체지향의 원리 와 스프링이 어떻게 지원하는 지
-
-IOC(제어의 역전), DI(의존 관계), 컨테이너,  다형성
-
-SOLID(객체지향 설계의 원칙)- SRP, OCP, DIP,
-
-### JAVA 기초
-
-#### 객체
+### 객체
 - 속성 → 변수
 - 기능 → 함수
----
+
 ### 객체지향 프로그래밍
 
 컴퓨터 프로그램을 여러 독립적인 부품들의 조합, 객체들의 유기적인 협력과 결합으로 파악
@@ -38,9 +37,6 @@ SOLID(객체지향 설계의 원칙)- SRP, OCP, DIP,
 - 추상화
 
   공통성과 본질을 모아 추출한다 /   **역할과 구현의 분리**
-
-  ![자동차-추상화](https://prod-files-secure.s3.us-west-2.amazonaws.com/bfab8e96-b198-4e50-8604-f006c16e963d/479a95e5-55dd-4b19-b7ef-6670a178ac0c/Untitled.png)
-
   이동수단 ( 상위 클래스 )  - 자동차, 오토바이( 하위 클래스 )
 
   전진, 후진 공통적인 기능 (메서드)  뿐만 아닌 바퀴 공통적인 속성(변수) 도 가능
@@ -77,15 +73,13 @@ SOLID(객체지향 설계의 원칙)- SRP, OCP, DIP,
   기존 클래스 재활용하여 새 클래스 작성
 
   클래스 간 공유될 수 있는 속성, 기능을 **상위클래스로 부터 확장된 여러 개 하위클래스들이 모두 상위 클래스의 속성과 기능을 간편하게 사용**할 수 있도록 → 반복X 간편하게 접근
+  
+빨간색 → 속성과 기능 (모두 공통적인 부분
 
-  ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/bfab8e96-b198-4e50-8604-f006c16e963d/c886e5a7-8240-41aa-b1bd-6af493a67015/Untitled.png)
+파란색 → 자동차와 오토바이의 각자 고유의 기능들
 
-  빨간색 → 속성과 기능 (모두 공통적인 부분
-
-  파란색 → 자동차와 오토바이의 각자 고유의 기능들
-
-    ```java
-     // vehicle 클래스
+```
+// vehicle 클래스
     public class vehicle {   // 상위클래스 정의
     	String model; 
     	String color;
@@ -98,10 +92,11 @@ SOLID(객체지향 설계의 원칙)- SRP, OCP, DIP,
     		System.out.println("후진");
     	}
     }
-    ```
+```
 
-    ```java
-    // car 클래스
+ 
+```
+// car 클래스
     public class Car extends vehicle{ // 하위클래스 car로 확장
      
      //car의 고유 기능 추가
@@ -111,10 +106,10 @@ SOLID(객체지향 설계의 원칙)- SRP, OCP, DIP,
     	 System.out.println("창문열기");
     	 }
     }
-    ```
+```
 
-    ```java
-    //motorbike 클래스
+```
+//motorbike 클래스
     public class motorbike extends vehicle{
      
      //motorbike의 고유 기능 추가
@@ -129,7 +124,7 @@ SOLID(객체지향 설계의 원칙)- SRP, OCP, DIP,
     		System.out.println("묘기중");
     	}
     }
-    ```
+```
 
   **매서드 오버라이딩**
 
