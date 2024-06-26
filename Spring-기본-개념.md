@@ -78,7 +78,7 @@
 
 파란색 → 자동차와 오토바이의 각자 고유의 기능들
 
-```
+```java
 // vehicle 클래스
     public class vehicle {   // 상위클래스 정의
     	String model; 
@@ -95,7 +95,7 @@
 ```
 
  
-```
+```java
 // car 클래스
     public class Car extends vehicle{ // 하위클래스 car로 확장
      
@@ -108,7 +108,7 @@
     }
 ```
 
-```
+```java
 //motorbike 클래스
     public class motorbike extends vehicle{
      
